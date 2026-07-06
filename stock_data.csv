@@ -1,0 +1,11 @@
+ID,Nom,Catégorie,Quantité,Seuil Alerte,Prix Unitaire (€),Valeur du Stock
+PROD001,Ordinateur Portable Pro,Matériel,15,5,899.99,13499.85
+PROD002,Souris Sans Fil Ergonomique,Accessoires,3,10,25.5,76.5
+PROD003,Écran 24 pouces IPS,Matériel,8,3,149.0,1192.0
+PROD004,Clavier Mécanique RGB,Accessoires,22,8,79.9,1757.8000000000002
+PROD005,Casque Réducteur de Bruit,Accessoires,19,5,129.0,1548.0
+PROD006,Disque Dur Externe 1To,Stockage,5,6,59.99,299.95
+PROD007,Câble HDMI 2m,Connectique,45,15,9.99,449.55
+PROD008,Hub USB-C 6-en-1,Connectique,2,5,39.99,79.98
+PROD009,Chaise de Bureau Ergonomique,Mobilier,7,2,199.0,1393.0
+PROD010,Support Ventilateur PC,Accessoires,18,5,29.99,539.8199999999999
